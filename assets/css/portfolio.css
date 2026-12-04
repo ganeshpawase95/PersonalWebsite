@@ -131,13 +131,10 @@ h2,.page-title { font-size:clamp(2.15rem,3.4vw,3.4rem); line-height:1.1; font-we
 .count { display:inline-grid; place-items:center; border:1px solid var(--line); border-radius:5px; padding:0 .38rem; font: .8rem/1.5 var(--mono); }
 .project-grid,.skill-grid,.blog-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.15rem; margin-top:1.7rem; }
 .skill-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
-.project { position:relative; display:flex; flex-direction:column; border:1px solid var(--line); overflow:hidden; border-radius:16px; background:var(--surface); transition:transform .18s,border-color .18s; }
+.project { position:relative; display:flex; flex-direction:column; border:1px solid var(--line); overflow:hidden; border-radius:16px; background:var(--surface); }
 .project a::after { content:""; position:absolute; inset:0; }
 .project:focus-within { outline:3px solid var(--blue); outline-offset:3px; }
 .project a:focus-visible { outline:none; }
-@media (hover:hover) and (prefers-reduced-motion:no-preference) {
-  .project:hover { transform:perspective(1000px) translateY(-3px) rotateX(1deg); border-color:var(--mint); }
-}
 .filters { display:flex; flex-wrap:wrap; gap:.55rem; margin-top:1.6rem; }
 .filters button { border:1px solid var(--line); border-radius:2rem; background:var(--surface); color:var(--text); font-weight:600; padding:.48rem 1rem; }
 .filters button:hover { border-color:var(--blue); }
@@ -162,6 +159,38 @@ h2,.page-title { font-size:clamp(2.15rem,3.4vw,3.4rem); line-height:1.1; font-we
 .about,.career { display:grid; grid-template-columns: .9fr 1fr; gap:9%; }
 .body-copy p+p { margin:1rem 0; }
 .skill { padding:1.35rem; border:1px solid var(--line); border-radius:10px; }
+@media (hover:hover) {
+  :is(.skill, .project, .article-card, .job, .highlights > div) {
+    position:relative;
+    transition:transform .18s ease-out, box-shadow .18s ease-out;
+  }
+  :is(.job, .highlights > div) { border-radius:10px; }
+  :is(.skill, .project, .article-card, .job, .highlights > div):hover {
+    &::after {
+      content:"";
+      position:absolute;
+      inset:0;
+      padding:1px;
+      border-radius:inherit;
+      pointer-events:none;
+      background:var(--mint);
+      mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite:exclude;
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      transform:scale(1.025);
+      box-shadow:0 6px 18px color-mix(in srgb, var(--mint) 12%, transparent);
+      &::after {
+        background:linear-gradient(100deg, var(--line) 35%, var(--blue) 46%, var(--mint) 50%, var(--blue) 54%, var(--line) 65%) 100% 0 / 300% 100%;
+        animation:card-border-sweep 1.6s linear infinite;
+      }
+    }
+  }
+}
+@keyframes card-border-sweep {
+  from { background-position:100% 0; }
+  to { background-position:0 0; }
+}
 .skill-icon { margin-bottom:1rem; }
 .skill-icon:has(img) { background:#f0f6fa; }
 .skill-icon img { object-fit:contain; }

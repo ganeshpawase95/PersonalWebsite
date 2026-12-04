@@ -83,7 +83,7 @@ def timeline(roles):
     )
 
 
-def page(path, title, description, content, active, preview="assets/images/social-preview.jpg"):
+def page(path, title, description, content, active, keywords=(), preview="assets/images/social-preview.jpg"):
     target = ROOT / path
     base = "/" if path == "404.html" else "../" * (len(Path(path).parts) - 1)
     home = "" if path == "index.html" else base + "index.html"
@@ -101,9 +101,15 @@ def page(path, title, description, content, active, preview="assets/images/socia
         image = escape(SITE_URL + "/" + preview, quote=True)
         social = (f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}">'
                   f'<meta property="og:image" content="{image}"><meta name="twitter:card" content="summary_large_image">')
+    search_meta = ""
+    if path == "404.html":
+        search_meta = '<meta name="robots" content="noindex">'
+    elif keywords:
+        search_meta = f'<meta name="keywords" content="{escape(", ".join(keywords))}">'
     target.parent.mkdir(parents=True, exist_ok=True)
     html = LAYOUT.substitute(
         base=base, home=home, title=escape(title), description=escape(description),
+        search_meta=search_meta,
         social=social, content=content, navigation="".join(links), symbols=SYMBOLS,
         **{name: icon(name) for name in ("mail", "sun", "moon", "menu", "close")}
     )
@@ -130,9 +136,14 @@ def build():
                                           "briefcase", "layers", "file", "mail", "linkedin")}
     )
     page("index.html", "Ganesh Pawase | Full-Stack Developer & ERPNext Consultant",
-         "Ganesh Pawase builds web applications, REST APIs and ERPNext solutions in Navi Mumbai. Explore his projects, skills and experience.", home, "Home")
-    page("projects/index.html", "Projects | Ganesh Pawase", "Software projects by Ganesh Pawase.",
-         subpage("Portfolio", "All projects", gallery(projects, "../")), "Projects")
+         "Ganesh Pawase is a full-stack developer and ERPNext consultant in Navi Mumbai. Explore his Angular and ASP.NET Core applications, Frappe work and automation projects.",
+         home, "Home", ("Ganesh Pawase", "full-stack developer in Navi Mumbai", "ERPNext consultant", "Angular", "ASP.NET Core"))
+    project_intro = ('<p class="page-intro">Explore my software projects, from WebRTC voice calls and chat '
+                     'to Excel research automation and election administration.</p>')
+    page("projects/index.html", "Software Development Projects | Ganesh Pawase",
+         "Browse Ganesh Pawase’s software portfolio, including a WebRTC calling app, Excel research automation, ERPNext and Frappe work, and election management software.",
+         subpage("Portfolio", "Software development projects", project_intro + gallery(projects, "../")), "Projects",
+         ("software development portfolio", "WebRTC application", "ERPNext projects", "browser automation"))
     for project in projects:
         name = escape(project["name"])
         preview = (f'assets/images/previews/{project["image"]}.jpg' if "image" in project
@@ -142,13 +153,21 @@ def build():
         body = f'''<div class="detail"><p class="page-intro">{escape(project["desc"])}</p>
         {tags(project["tags"])}{artwork}
         <h2>Project overview</h2><p>{escape(project["overview"])}</p></div>'''
-        page(f'projects/{project["slug"]}/index.html', f'{project["name"]} | Ganesh Pawase',
+        page(f'projects/{project["slug"]}/index.html', f'{project.get("search_title", project["name"])} | Ganesh Pawase',
              project["desc"], subpage(escape(project["category"]), name, body, "../index.html", "All projects"),
-             "Projects", preview)
-    page("blogs/index.html", "Blogs | Ganesh Pawase", "Technical notes by Ganesh Pawase on JavaScript and browser graphics.",
-         subpage("Writing", "Technical notes", blog_cards(articles, "h2")), "Blogs")
-    page("experience/index.html", "Experience | Ganesh Pawase", "Ganesh Pawase’s software development experience.",
-         subpage("Experience", "Career timeline", '<div class="timeline">' + timeline(roles) + "</div>"), "Experience")
+             "Projects", (project["name"], *project["tags"]), preview)
+    blog_intro = ('<p class="page-intro">Start with JavaScript variables and functions, or explore how a '
+                  'Three.js scene, camera and renderer work together to draw a 3D object in the browser.</p>')
+    page("blogs/index.html", "JavaScript & Three.js Notes | Ganesh Pawase",
+         "Read Ganesh Pawase’s beginner notes on JavaScript fundamentals and creating 3D browser graphics with Three.js scenes, cameras and meshes.",
+         subpage("Writing", "JavaScript and Three.js notes", blog_intro + blog_cards(articles, "h2")), "Blogs",
+         ("JavaScript fundamentals", "Three.js for beginners", "3D browser graphics"))
+    career_intro = ('<p class="page-intro">I started in web development and design, then joined Nebula Technology '
+                    'as a full-stack developer intern before moving into software engineering at Neptron Technologies.</p>')
+    page("experience/index.html", "Software Engineering Experience | Ganesh Pawase",
+         "Follow Ganesh Pawase’s career from web development internships and full-stack development at Nebula Technology to software engineering at Neptron Technologies.",
+         subpage("Experience", "Software engineering experience", career_intro + '<div class="timeline">' + timeline(roles) + "</div>"),
+         "Experience", ("Ganesh Pawase", "junior software engineer", "full-stack development", "web development internships"))
     page("404.html", "Page not found | Ganesh Pawase", "Return to Ganesh Pawase’s portfolio.",
          subpage("404", "Page not found", '<p class="page-intro">You can explore my work from the homepage.</p>',
                  "/index.html", "Return home"), "")

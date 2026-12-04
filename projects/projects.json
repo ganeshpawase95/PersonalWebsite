@@ -5,9 +5,9 @@
     "group": "Full Stack",
     "category": "Real-time communication",
     "illustration": "calling",
-    "desc": "A WebRTC application for calls and chat in the browser.",
+    "desc": "Make voice calls and exchange text messages in the same browser application, with WebRTC handling real-time voice communication.",
     "overview": "The project brings voice communication and text conversations into a browser-based experience.",
-    "tags": ["WebRTC", "Browser application"]
+    "tags": ["WebRTC", "Browser voice calls", "Text chat"]
   },
   {
     "slug": "ai-item-classification",
@@ -15,9 +15,9 @@
     "group": "AI",
     "category": "Machine learning",
     "illustration": "classification",
-    "desc": "An AI project that sorts items into categories using their size and shape.",
+    "desc": "This machine learning project uses two physical features, size and shape, to classify items into groups.",
     "overview": "Size and shape are the distinguishing features in this classification task. The project explores how those physical attributes can be used to group items.",
-    "tags": ["AI", "Classification"]
+    "tags": ["Machine learning", "Item classification"]
   },
   {
     "slug": "company-research-automation",
@@ -25,7 +25,7 @@
     "group": "Automation",
     "category": "Research workflow",
     "illustration": "research",
-    "desc": "A spreadsheet-to-spreadsheet workflow for researching companies on the web.",
+    "desc": "An Excel automation workflow takes a list of companies, researches each one through browser searches and returns the findings in a structured spreadsheet.",
     "overview": "The workflow starts with a company list in Excel, uses browser searches to research each entry, and organizes findings into the required Excel format.",
     "tags": ["Excel", "Browser automation"]
   },
@@ -35,7 +35,7 @@
     "group": "Automation",
     "category": "Recruitment workflow",
     "illustration": "resume",
-    "desc": "A recruitment workflow for authorized résumé downloads from Naukri.",
+    "desc": "A browser automation project for recruiters who use Naukri to retrieve résumés through their authorized accounts.",
     "overview": "The scope is résumé retrieval within a recruiter's authorized access and the platform's terms. The illustration represents the document workflow using abstract shapes.",
     "tags": ["Recruitment", "Browser automation"]
   },
@@ -45,7 +45,7 @@
     "group": "ERP",
     "category": "Case study in preparation",
     "illustration": "erp",
-    "desc": "ERPNext implementation, consulting and custom applications built with Frappe.",
+    "desc": "An upcoming case study on ERPNext implementation and customization, with a focus on how Frappe applications support business workflows.",
     "overview": "This case study is reserved for a closer look at ERPNext customization and the role of Frappe applications in a business workflow.",
     "tags": ["ERPNext", "Frappe", "Python"]
   },
@@ -55,20 +55,22 @@
     "group": "ERP",
     "category": "Case study in preparation",
     "illustration": "crm",
-    "desc": "A planned case study on customer relationship management in real estate.",
+    "desc": "A planned case study exploring customer relationship management in real estate, with a focus on CRM workflows and integrations.",
     "overview": "The intended focus is CRM workflows and integrations in the real estate sector. Project-specific contributions and results are pending confirmation.",
     "tags": ["CRM", "Integrations"]
   },
   {
     "slug": "election-fulcrum",
     "name": "Election Fulcrum",
+    "search_title": "Election Fulcrum – Online Election Management System",
     "category": "Web application",
     "image": "votingsystem",
     "desc": "An online election system for candidate registration, document verification and election administration.",
     "overview": "The application brings candidate records and verification into a single administrative workflow. Its design includes separate credentials for candidates and voters.",
     "tags": [
-      "Registration",
-      "Administration"
+      "Candidate registration",
+      "Document verification",
+      "Election administration"
     ],
     "links": {}
   },
@@ -77,7 +79,7 @@
     "name": "Hotel Management System",
     "category": "Business software",
     "image": "hotel",
-    "desc": "A hotel operations project connecting front-desk tasks with housekeeping workflows.",
+    "desc": "A hotel management system that connects guest check-in, check-out and room assignments at the front desk with room-status updates for housekeeping.",
     "overview": "The project covers check-in and check-out, room assignments and room-status updates for housekeeping staff.",
     "tags": [
       "Hospitality",
@@ -90,7 +92,7 @@
     "name": "Children’s Mental Health Website",
     "category": "Educational website",
     "image": "mentalhealthweb",
-    "desc": "An educational website bringing mental health awareness resources and wellbeing videos together.",
+    "desc": "An educational website about children’s mental health that brings introductory reading, yoga tips and wellbeing videos together in one place.",
     "overview": "The site organizes introductory reading, yoga tips and videos in one place for visitors exploring mental wellbeing.",
     "tags": [
       "Education",
@@ -103,7 +105,7 @@
     "name": "Children’s Mental Health Application",
     "category": "Web application",
     "image": "mentalapp",
-    "desc": "A questionnaire-based application exploring anxiety, depression and stress.",
+    "desc": "A children’s mental health web application that organizes self-reported questionnaire responses about anxiety, depression and stress by topic.",
     "overview": "The application groups self-reported responses by topic. The project focuses on the questionnaire experience and the organization of responses.",
     "tags": [
       "Questionnaires",
@@ -116,7 +118,7 @@
     "name": "Personal Portfolio",
     "category": "Personal website",
     "image": "portfolio-v1",
-    "desc": "An earlier edition of my personal site, presenting my development work and experience.",
+    "desc": "An earlier version of my developer portfolio built with HTML, CSS and JavaScript to showcase project previews, technical skills and career experience.",
     "overview": "This edition collected project previews, technology skills and career information in a static portfolio.",
     "tags": [
       "HTML & CSS",

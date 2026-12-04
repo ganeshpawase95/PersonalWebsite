@@ -77,6 +77,24 @@ matchMedia("(max-width: 900px)").addEventListener("change", () => setMenu(false)
 document.querySelector("[data-year]").textContent = new Date().getFullYear();
 
 if ("IntersectionObserver" in window) {
+  const touchLayout = matchMedia("(hover: none)");
+  const cards = document.querySelectorAll(".skill, .project, .article-card, .job, .highlights > div");
+  const cardVisibility = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      entry.target.toggleAttribute("data-card-visible", entry.isIntersecting);
+    }
+  }, { rootMargin: "-64px 0px 0px" });
+
+  function syncTouchCards() {
+    cardVisibility.disconnect();
+    for (const card of cards) {
+      card.removeAttribute("data-card-visible");
+      if (touchLayout.matches) cardVisibility.observe(card);
+    }
+  }
+  touchLayout.addEventListener("change", syncTouchCards);
+  syncTouchCards();
+
   const entryEdges = new WeakMap();
   const observer = new IntersectionObserver(entries => {
     const siblingsEntering = new Map();

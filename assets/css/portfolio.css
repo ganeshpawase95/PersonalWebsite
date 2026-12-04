@@ -159,33 +159,46 @@ h2,.page-title { font-size:clamp(2.15rem,3.4vw,3.4rem); line-height:1.1; font-we
 .about,.career { display:grid; grid-template-columns: .9fr 1fr; gap:9%; }
 .body-copy p+p { margin:1rem 0; }
 .skill { padding:1.35rem; border:1px solid var(--line); border-radius:10px; }
+:is(.skill, .project, .article-card, .job, .highlights > div) {
+  position:relative;
+  transition:transform .18s ease-out, box-shadow .18s ease-out;
+}
+:is(.job, .highlights > div) { border-radius:10px; }
+:is(.skill, .project, .article-card, .job, .highlights > div)::after {
+  content:var(--card-edge, none);
+  position:absolute;
+  inset:0;
+  padding:var(--card-edge-width, 1px);
+  border-radius:inherit;
+  pointer-events:none;
+  background:var(--mint);
+  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite:exclude;
+}
+@media (prefers-reduced-motion:no-preference) {
+  :is(.skill, .project, .article-card, .job, .highlights > div)::after {
+    background:linear-gradient(100deg, var(--line) 35%, var(--blue) 46%, var(--mint) 50%, var(--blue) 54%, var(--line) 65%) 100% 0 / 300% 100%;
+    animation:card-border-sweep 1.6s linear infinite;
+  }
+}
 @media (hover:hover) {
-  :is(.skill, .project, .article-card, .job, .highlights > div) {
-    position:relative;
-    transition:transform .18s ease-out, box-shadow .18s ease-out;
-  }
-  :is(.job, .highlights > div) { border-radius:10px; }
   :is(.skill, .project, .article-card, .job, .highlights > div):hover {
-    &::after {
-      content:"";
-      position:absolute;
-      inset:0;
-      padding:1px;
-      border-radius:inherit;
-      pointer-events:none;
-      background:var(--mint);
-      mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-      mask-composite:exclude;
-    }
-    @media (prefers-reduced-motion:no-preference) {
-      transform:scale(1.025);
-      box-shadow:0 6px 18px color-mix(in srgb, var(--mint) 12%, transparent);
-      &::after {
-        background:linear-gradient(100deg, var(--line) 35%, var(--blue) 46%, var(--mint) 50%, var(--blue) 54%, var(--line) 65%) 100% 0 / 300% 100%;
-        animation:card-border-sweep 1.6s linear infinite;
-      }
-    }
+    --card-edge:"";
   }
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  :is(.skill, .project, .article-card, .job, .highlights > div):hover {
+    transform:scale(1.025);
+    box-shadow:0 6px 18px color-mix(in srgb, var(--mint) 12%, transparent);
+  }
+}
+@media (hover:none) {
+  [data-card-visible] { --card-edge:""; --card-edge-width:2px; }
+}
+@media (hover:none) and (prefers-reduced-motion:no-preference) {
+  [data-card-visible] { transform:scale(1.012); }
 }
 @keyframes card-border-sweep {
   from { background-position:100% 0; }

@@ -116,9 +116,13 @@ def render_page(output, paths, skills, preview, ga_id, path, title, description,
     robots = "noindex, follow" if error or preview else "index, follow, max-image-preview:large"
     verification = (SOURCE / "verification.html").read_text(encoding="utf-8") if path == "index.html" else ""
     analytics = consent = ""
-    if ga_id and not error:
+    if ga_id and not error and not preview:
         analytics = f'<script defer src="/assets/js/analytics.js" data-measurement="{ga_id}"></script>'
-        consent = '<button type="button" class="analytics-choice" hidden>Allow Google Analytics</button>'
+        consent = ('<section class="shell analytics-settings" aria-label="Analytics preferences" hidden>'
+                   '<p id="analytics-notice">Allow Google Analytics to use cookies to measure page views '
+                   'and interactions with projects, résumé, blog and contact links. This is optional. '
+                   'You can turn it off here at any time.</p><button type="button" class="analytics-choice" '
+                   'aria-describedby="analytics-notice">Allow Google Analytics</button></section>')
     head = [] if error else [social_meta(url, title, description), schema(url, title, skills)]
     head.extend(part for part in (verification.strip(), analytics) if part)
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -198,9 +202,11 @@ def publish():
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, target)
     preview = os.environ.get("CONTEXT", "production") != "production"
-    ga_id = "" if preview else os.environ.get("GA4_MEASUREMENT_ID", "").strip()
-    if ga_id and not re.fullmatch(r"G-[A-Z0-9]+", ga_id):
-        raise ValueError("GA4_MEASUREMENT_ID must be a GA4 web measurement ID")
+    ga_id = ""
+    if os.environ.get("CONTEXT") == "production":
+        ga_id = os.environ.get("GA4_MEASUREMENT_ID", "G-Z86ESBP28P").strip()
+        if ga_id and not re.fullmatch(r"G-[A-Z0-9]+", ga_id):
+            raise ValueError("GA4_MEASUREMENT_ID must be a GA4 web measurement ID")
     build(output, preview, ga_id)
     from validate_seo import validate
     validate(output, preview)

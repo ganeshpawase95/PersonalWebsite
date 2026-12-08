@@ -225,6 +225,8 @@ footer { border-top:1px solid var(--line); }
 .foot { padding:1.35rem 0; font-size:.85rem; }
 .foot div { display:flex; flex-wrap:wrap; gap:1.2rem; }
 .analytics-choice { color:var(--mint); padding:0; border:0; background:none; cursor:pointer; }
+.analytics-settings { padding-bottom:1.35rem; font-size:.85rem; color:var(--muted); }
+.analytics-settings p { max-width:70ch; margin:0 0 .5rem; }
 .subpage { min-height:65vh; }
 .subpage .eyebrow { margin-top:2rem; }
 .page-intro { margin-top:1rem; max-width:45rem; }

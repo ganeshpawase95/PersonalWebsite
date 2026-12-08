@@ -1,6 +1,7 @@
 [
   {
     "slug": "browser-calling-chat",
+    "search_title": "WebRTC Browser Calling & Chat Application",
     "name": "Browser Calling & Chat",
     "group": "Full Stack",
     "category": "Real-time communication",
@@ -11,6 +12,7 @@
   },
   {
     "slug": "ai-item-classification",
+    "search_title": "AI-Based Item Classification",
     "name": "AI Item Classification",
     "group": "AI",
     "category": "Machine learning",
@@ -21,6 +23,7 @@
   },
   {
     "slug": "company-research-automation",
+    "search_title": "Company Research Automation Tool",
     "name": "Company Research Automation",
     "group": "Automation",
     "category": "Research workflow",
@@ -31,6 +34,7 @@
   },
   {
     "slug": "naukri-resume-automation",
+    "search_title": "Naukri Resume Download Automation",
     "name": "Naukri Resume Automation",
     "group": "Automation",
     "category": "Recruitment workflow",
@@ -41,6 +45,7 @@
   },
   {
     "slug": "erpnext-frappe-solutions",
+    "search_title": "ERPNext & Frappe Application Development",
     "name": "ERPNext & Frappe Solutions",
     "group": "ERP",
     "category": "Case study in preparation",
@@ -65,6 +70,7 @@
     "search_title": "Election Fulcrum – Online Election Management System",
     "category": "Web application",
     "image": "votingsystem",
+    "image_size": [554, 318],
     "desc": "An online election system for candidate registration, document verification and election administration.",
     "overview": "The application brings candidate records and verification into a single administrative workflow. Its design includes separate credentials for candidates and voters.",
     "tags": [
@@ -79,6 +85,7 @@
     "name": "Hotel Management System",
     "category": "Business software",
     "image": "hotel",
+    "image_size": [1160, 520],
     "desc": "A hotel management system that connects guest check-in, check-out and room assignments at the front desk with room-status updates for housekeeping.",
     "overview": "The project covers check-in and check-out, room assignments and room-status updates for housekeeping staff.",
     "tags": [
@@ -92,6 +99,7 @@
     "name": "Children’s Mental Health Website",
     "category": "Educational website",
     "image": "mentalhealthweb",
+    "image_size": [1160, 555],
     "desc": "An educational website about children’s mental health that brings introductory reading, yoga tips and wellbeing videos together in one place.",
     "overview": "The site organizes introductory reading, yoga tips and videos in one place for visitors exploring mental wellbeing.",
     "tags": [
@@ -105,6 +113,7 @@
     "name": "Children’s Mental Health Application",
     "category": "Web application",
     "image": "mentalapp",
+    "image_size": [1160, 652],
     "desc": "A children’s mental health web application that organizes self-reported questionnaire responses about anxiety, depression and stress by topic.",
     "overview": "The application groups self-reported responses by topic. The project focuses on the questionnaire experience and the organization of responses.",
     "tags": [
@@ -118,6 +127,7 @@
     "name": "Personal Portfolio",
     "category": "Personal website",
     "image": "portfolio-v1",
+    "image_size": [1160, 652],
     "desc": "An earlier version of my developer portfolio built with HTML, CSS and JavaScript to showcase project previews, technical skills and career experience.",
     "overview": "This edition collected project previews, technology skills and career information in a static portfolio.",
     "tags": [

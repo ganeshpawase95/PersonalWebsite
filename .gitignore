@@ -1,2 +1,4 @@
 .qodo
 temp-vscode/
+/dist/
+__pycache__/

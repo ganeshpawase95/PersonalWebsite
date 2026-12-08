@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>$title</title>
   <meta name="description" content="$description">
+  <meta name="author" content="Ganesh Pawase">
   $search_meta
   <meta name="theme-color" content="#080d19">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="$title">
-  <meta property="og:description" content="$description">
-  $social
+$page_head
   <link rel="icon" href="${base}assets/images/gp.svg" type="image/svg+xml">
+  <link rel="icon" href="${base}assets/images/gp-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="${base}assets/images/gp-180.png" sizes="180x180">
   <link rel="preload" href="${base}assets/fonts/spacegrotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="${base}assets/js/theme.js"></script>
+  <script>$theme_script</script>
   <link rel="stylesheet" href="${base}assets/css/portfolio.css">
   <script src="${base}assets/js/portfolio.js" defer></script>
 </head>
@@ -21,10 +21,10 @@
 $symbols
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="shell header-inner">
-  <a class="brand" href="${home}#home" aria-label="ganesh.dev home"><img src="${base}assets/images/gp.svg" width="36" height="36" alt=""><span>ganesh<span class="brand-suffix">.dev</span></span></a>
+  <a class="brand" href="${home}#home" aria-label="Ganesh Pawase home"><img src="${base}assets/images/gp.svg" width="36" height="36" alt=""><span>ganesh<span class="brand-suffix">.dev</span></span></a>
   <nav id="navigation" aria-label="Main navigation">$navigation</nav>
   <div class="header-tools"><button class="theme icon-button" type="button" aria-label="Switch to light theme" title="Switch theme">$sun $moon</button><a class="talk" href="${home}#contact">$mail Let's talk</a><button class="menu icon-button" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open menu">$menu $close</button></div>
 </div></header>
 <main id="main">$content</main>
-<footer><div class="shell foot"><span>© <span data-year>2026</span> Ganesh Pawase</span><div><a href="https://github.com/ganeshpawase95">GitHub</a><a href="https://www.linkedin.com/in/ganeshpawase/">LinkedIn</a><a href="mailto:itsganeshpawase@gmail.com">Email</a></div></div></footer>
+<footer><div class="shell foot"><span>© <span data-year>2026</span> Ganesh Pawase</span><div><a href="https://github.com/ganeshpawase95">GitHub</a><a href="https://www.linkedin.com/in/ganeshpawase/">LinkedIn</a><a href="https://dev.to/ganeshpawase95">DEV</a><a href="mailto:itsganeshpawase@gmail.com">Email</a>$consent</div></div></footer>
 </body></html>

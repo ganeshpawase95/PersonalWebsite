@@ -2,15 +2,23 @@
   {
     "title": "Getting Started with Three.js",
     "topic": "3D graphics",
+    "category": "Three.js",
     "summary": "How scenes, cameras, renderers and meshes fit together to draw 3D graphics in a browser.",
+    "cover": "assets/images/blogs/threejs.svg",
     "icon": "box",
+    "featured": true,
+    "platform": "DEV.to",
     "url": "https://dev.to/ganeshpawase95/threejs-1b9i"
   },
   {
     "title": "Understanding the Basics of JavaScript",
     "topic": "JavaScript",
+    "category": "JavaScript",
     "summary": "An introduction to variables, data types, functions and control flow.",
+    "cover": "assets/images/blogs/javascript.svg",
     "icon": "code",
+    "featured": false,
+    "platform": "DEV.to",
     "url": null
   }
 ]

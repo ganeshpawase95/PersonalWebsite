@@ -7,24 +7,110 @@
   <meta name="description" content="$description">
   <meta name="author" content="Ganesh Pawase">
   $search_meta
-  <meta name="theme-color" content="#080d19">
+  <meta name="theme-color" content="#080810">
 $page_head
   <link rel="icon" href="${base}assets/images/gp.svg" type="image/svg+xml">
   <link rel="icon" href="${base}assets/images/gp-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="${base}assets/images/gp-180.png" sizes="180x180">
   <link rel="preload" href="${base}assets/fonts/spacegrotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="${base}assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <script>$theme_script</script>
-  <link rel="stylesheet" href="${base}assets/css/portfolio.css">
+  <link rel="stylesheet" href="${base}assets/css/tokens.css">
+  <link rel="stylesheet" href="${base}assets/css/base.css">
+  <link rel="stylesheet" href="${base}assets/css/components.css">
+  <link rel="stylesheet" href="${base}assets/css/sections.css">
+  <script src="${base}assets/vendor/gsap.min.js" defer></script>
+  <script src="${base}assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="${base}assets/js/motion.js" defer></script>
   <script src="${base}assets/js/portfolio.js" defer></script>
 </head>
 <body>
 $symbols
+$preloader
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+<div class="ambient-bg" aria-hidden="true">
+  <div class="ambient-orb ambient-orb-1"></div>
+  <div class="ambient-orb ambient-orb-2"></div>
+  <div class="ambient-orb ambient-orb-3"></div>
+</div>
+<div class="cursor-spotlight" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="shell header-inner">
-  <a class="brand" href="${home}#home" aria-label="Ganesh Pawase home"><img src="${base}assets/images/gp.svg" width="36" height="36" alt=""><span>ganesh<span class="brand-suffix">.dev</span></span></a>
-  <nav id="navigation" aria-label="Main navigation">$navigation</nav>
-  <div class="header-tools"><button class="theme icon-button" type="button" aria-label="Switch to light theme" title="Switch theme">$sun $moon</button><a class="talk" href="${home}#contact">$mail Let's talk</a><button class="menu icon-button" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open menu">$menu $close</button></div>
-</div></header>
+
+<header class="site-header">
+  <div class="nav-pill">
+    <a class="brand" href="${home}#home" aria-label="Ganesh Pawase home">
+      <img src="${base}assets/images/gp.svg" width="34" height="34" alt="GP monogram">
+      <span class="brand-text">ganesh<span class="brand-suffix">.dev</span></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <span class="nav-indicator" aria-hidden="true"></span>
+      $navigation
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">$sun $moon</button>
+      <a class="nav-resume" href="${base}assets/images/Ganesh%20Pawase%20Full-Stack%20Dev%20Resume.pdf" download aria-label="Download Resume">$download <span class="resume-text">Resume</span></a>
+      <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobile-nav" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+  <nav class="mobile-nav-links" aria-label="Mobile menu">$mobile_navigation</nav>
+  <div class="mobile-nav-footer">
+    <a class="btn btn-primary" href="${base}assets/images/Ganesh%20Pawase%20Full-Stack%20Dev%20Resume.pdf" download>$download Download Resume</a>
+    <a class="btn btn-secondary" href="mailto:itsganeshpawase@gmail.com">$mail Email me</a>
+  </div>
+</div>
+
 <main id="main">$content</main>
-<footer><div class="shell foot"><span>© <span data-year>2026</span> Ganesh Pawase</span><div><a href="https://github.com/ganeshpawase95">GitHub</a><a href="https://www.linkedin.com/in/ganeshpawase/">LinkedIn</a><a href="https://dev.to/ganeshpawase95">DEV</a><a href="mailto:itsganeshpawase@gmail.com">Email</a></div></div>$consent</footer>
-</body></html>
+
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div>
+      <a class="brand" href="${home}#home" aria-label="Ganesh Pawase home">
+        <img src="${base}assets/images/gp.svg" width="36" height="36" alt="GP monogram">
+        <span class="brand-text">Ganesh <span class="brand-suffix">Pawase</span></span>
+      </a>
+      <p class="footer-tagline">Full-Stack Software Developer &amp; ERPNext / Frappe Consultant building scalable enterprise systems and intelligent automation.</p>
+      <p class="footer-tagline" style="margin-top:.65rem;font-family:var(--font-mono);font-size:.76rem;color:var(--accent-2);">Build with purpose. Automate intelligently. Keep innovating.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <div class="footer-links">
+        <a href="${home}#about">About</a>
+        <a href="${home}#skills">Skills</a>
+        <a href="/experience/">Experience</a>
+        <a href="/projects/">Projects</a>
+        <a href="/blogs/">Blogs</a>
+        <a href="${home}#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <div class="footer-links">
+        <a href="https://github.com/ganeshpawase95" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ganeshpawase/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://dev.to/ganeshpawase95" target="_blank" rel="noopener noreferrer">Dev.to</a>
+        <a href="mailto:itsganeshpawase@gmail.com">itsganeshpawase@gmail.com</a>
+        <a href="${base}assets/images/Ganesh%20Pawase%20Full-Stack%20Dev%20Resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+    <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">$arrow_up</button>
+  </div>
+  <div class="shell footer-bottom">
+    <span>© <span data-year>2026</span> Ganesh Pawase. All rights reserved.</span>
+    <div class="social-row">
+      <a class="social-btn" href="https://github.com/ganeshpawase95" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">$github</a>
+      <a class="social-btn" href="https://www.linkedin.com/in/ganeshpawase/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">$linkedin</a>
+      <a class="social-btn" href="https://dev.to/ganeshpawase95" target="_blank" rel="noopener noreferrer" aria-label="Dev.to profile">$devto</a>
+      <a class="social-btn" href="mailto:itsganeshpawase@gmail.com" aria-label="Email Ganesh Pawase">$mail</a>
+    </div>
+  </div>
+  $consent
+</footer>
+
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

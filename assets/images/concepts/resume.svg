@@ -1,10 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 245" fill="none" stroke="#88bcbf" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-  <g transform="rotate(-9 216 123)">
-  <rect x="153" y="54" width="115" height="134" rx="8" fill="#1a304a" stroke="#587697"/>
-  <rect x="166" y="65" width="115" height="134" rx="8" fill="#234054"/>
-  <rect x="181" y="81" width="33" height="32" rx="5" fill="#33536d"/>
-  <path d="M225 88h38m-38 12h24m-68 28h78m-78 14h62m-62 14h73m-73 14h48" stroke="#91b5cb"/>
-  </g>
-  <circle cx="285" cy="151" r="33" fill="#165449"/>
-  <path d="M285 131v28m-11-10 11 11 11-11m-25 17h28" stroke="#98f6d5" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <radialGradient id="c4-bg" cx="50%" cy="48%" r="70%">
+      <stop stop-color="#2E1065" stop-opacity=".65"/><stop offset=".6" stop-color="#10101C"/><stop offset="1" stop-color="#080810"/>
+    </radialGradient>
+    <linearGradient id="c4-g" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#c4-bg)"/>
+  <!-- Stacked abstract doc cards -->
+  <rect x="208" y="74" width="176" height="214" rx="16" fill="#171726" fill-opacity=".7" stroke="#6366F1" stroke-opacity=".4" transform="rotate(-7 208 74)"/>
+  <rect x="250" y="70" width="176" height="214" rx="16" fill="#171726" fill-opacity=".85" stroke="#8B5CF6" stroke-opacity=".5" transform="rotate(6 250 70)"/>
+  <rect x="232" y="64" width="176" height="222" rx="18" fill="#171726" stroke="url(#c4-g)" stroke-width="2"/>
+  <rect x="262" y="96" width="52" height="52" rx="12" fill="#8B5CF6" fill-opacity=".22" stroke="#8B5CF6" stroke-width="1.4"/>
+  <path d="M276 116a12 12 0 1 1 24 0" stroke="#F5F5FF" stroke-width="2" stroke-linecap="round"/>
+  <rect x="328" y="102" width="52" height="9" rx="4.5" fill="#F5F5FF" fill-opacity=".7"/>
+  <rect x="328" y="120" width="36" height="7" rx="3.5" fill="#22D3EE" fill-opacity=".55"/>
+  <rect x="262" y="168" width="116" height="8" rx="4" fill="#A1A1B5" fill-opacity=".35"/>
+  <rect x="262" y="186" width="96" height="8" rx="4" fill="#A1A1B5" fill-opacity=".25"/>
+  <rect x="262" y="204" width="108" height="8" rx="4" fill="#A1A1B5" fill-opacity=".25"/>
+  <!-- Download pulse badge -->
+  <circle cx="388" cy="248" r="28" fill="#10101C" stroke="url(#c4-g)" stroke-width="2.2"/>
+  <path d="M388 236v20M379 249l9 9 9-9" stroke="#22D3EE" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

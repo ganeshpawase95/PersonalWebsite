@@ -3,137 +3,294 @@
     "slug": "browser-calling-chat",
     "search_title": "WebRTC Browser Calling & Chat Application",
     "name": "Browser Calling & Chat",
-    "group": "Full Stack",
+    "group": "Full-Stack",
+    "featured": true,
     "category": "Real-time communication",
     "illustration": "calling",
     "desc": "Make voice calls and exchange text messages in the same browser application, with WebRTC handling real-time voice communication.",
     "overview": "The project brings voice communication and text conversations into a browser-based experience.",
-    "tags": ["WebRTC", "Browser voice calls", "Text chat"]
+    "problem": "Teams and users often switch between separate tools for instant voice calls and text messaging, increasing friction during quick collaborations.",
+    "solution": "A unified browser-based application powered by WebRTC for peer-to-peer real-time audio paired with synchronized text chat inside one clean interface.",
+    "features": [
+      "Real-time browser-to-browser voice calling powered by WebRTC",
+      "Integrated text chat alongside active voice sessions",
+      "Zero desktop plugin or client installation required",
+      "Browser media stream handling for clear audio communication"
+    ],
+    "workflow": ["Browser Client", "Signaling Exchange", "WebRTC Peer Audio", "Unified Chat UI"],
+    "challenges": "Handling peer connection lifecycle cleanly across browser sessions while keeping voice call controls responsive alongside live chat messages.",
+    "outcomes": "Demonstrated reliable real-time voice and text interaction directly inside standard web browsers.",
+    "tech_icons": [
+      { "name": "WebRTC", "icon": "assets/images/brands/webrtc.svg", "badge": true },
+      { "name": "JavaScript", "icon": "assets/images/icons/tech/javascript.svg" },
+      { "name": "HTML5", "icon": "assets/images/icons/tech/html5.svg" },
+      { "name": "CSS3", "icon": "assets/images/icons/tech/css3.svg" }
+    ],
+    "tags": ["WebRTC", "Browser voice calls", "Text chat"],
+    "links": {}
   },
   {
     "slug": "ai-item-classification",
     "search_title": "AI-Based Item Classification",
     "name": "AI Item Classification",
     "group": "AI",
+    "featured": true,
     "category": "Machine learning",
     "illustration": "classification",
     "desc": "This machine learning project uses two physical features, size and shape, to classify items into groups.",
     "overview": "Size and shape are the distinguishing features in this classification task. The project explores how those physical attributes can be used to group items.",
-    "tags": ["Machine learning", "Item classification"]
+    "problem": "Manually sorting items based on recurring physical attributes such as size and shape is slow and inconsistent at scale.",
+    "solution": "A structured machine learning classification workflow that evaluates size and shape features to assign items into organized categories.",
+    "features": [
+      "Feature-driven classification using size and shape attributes",
+      "Clear separation of input preparation, model prediction, and group assignment",
+      "Reusable categorization flow suitable for structured datasets"
+    ],
+    "workflow": ["Item Features", "Size & Shape Encoding", "ML Classifier", "Category Output"],
+    "challenges": "Designing consistent feature representations so overlapping item shapes and sizes are grouped cleanly.",
+    "outcomes": "Validated how focused physical attributes can drive automated item grouping workflows.",
+    "tech_icons": [
+      { "name": "Python", "icon": "assets/images/icons/tech/python.svg" },
+      { "name": "AI / ML", "icon": "assets/images/icons/tech/ai.svg" }
+    ],
+    "tags": ["Machine learning", "Item classification"],
+    "links": {}
   },
   {
     "slug": "company-research-automation",
     "search_title": "Company Research Automation Tool",
     "name": "Company Research Automation",
     "group": "Automation",
+    "featured": true,
     "category": "Research workflow",
     "illustration": "research",
     "desc": "An Excel automation workflow takes a list of companies, researches each one through browser searches and returns the findings in a structured spreadsheet.",
     "overview": "The workflow starts with a company list in Excel, uses browser searches to research each entry, and organizes findings into the required Excel format.",
-    "tags": ["Excel", "Browser automation"]
+    "problem": "Researching long lists of companies manually in a browser and copying details back into spreadsheets consumes hours of repetitive effort.",
+    "solution": "An automated Python and browser-based research pipeline that ingests Excel lists, gathers relevant public company information, and exports a clean, structured workbook.",
+    "features": [
+      "Excel input ingestion for batch company lists",
+      "Automated browser-based company research workflow",
+      "Structured data extraction and cleanup",
+      "Formatted Excel output ready for business teams"
+    ],
+    "workflow": ["Excel Input", "Browser Research", "Data Extraction", "Structured Output"],
+    "challenges": "Structuring inconsistent web search results into uniform spreadsheet columns reliably across different company entries.",
+    "outcomes": "Replaced repetitive manual lookup and formatting steps with a repeatable input-to-output spreadsheet workflow.",
+    "tech_icons": [
+      { "name": "Python", "icon": "assets/images/icons/tech/python.svg" },
+      { "name": "Browser Automation", "icon": "assets/images/icons/tech/selenium.svg" },
+      { "name": "Excel Processing", "icon": "assets/images/icons/tech/excel.svg" }
+    ],
+    "tags": ["Excel", "Browser automation"],
+    "links": {}
   },
   {
     "slug": "naukri-resume-automation",
     "search_title": "Naukri Resume Download Automation",
     "name": "Naukri Resume Automation",
     "group": "Automation",
+    "featured": false,
     "category": "Recruitment workflow",
     "illustration": "resume",
     "desc": "A browser automation project for recruiters who use Naukri to retrieve résumés through their authorized accounts.",
     "overview": "The scope is résumé retrieval within a recruiter's authorized access and the platform's terms. The illustration represents the document workflow using abstract shapes.",
-    "tags": ["Recruitment", "Browser automation"]
+    "problem": "Recruiters processing candidate pipelines spend significant time performing repetitive clicks to download résumés from authorized portal sessions.",
+    "solution": "A focused browser automation utility that streamlines authorized résumé retrieval while keeping private candidate details and confidential logic strictly protected.",
+    "features": [
+      "Operates strictly within authorized recruiter account access",
+      "Automates repetitive résumé download workflow steps",
+      "Designed with privacy — zero private candidate data exposed"
+    ],
+    "workflow": ["Authorized Session", "Candidate Queue", "Browser Automation", "Saved Résumés"],
+    "challenges": "Keeping automated browser interactions resilient and respectful of portal pacing, session state, and platform usage terms.",
+    "outcomes": "Demonstrated practical recruitment workflow automation without compromising account boundaries or candidate privacy.",
+    "tech_icons": [
+      { "name": "Python", "icon": "assets/images/icons/tech/python.svg" },
+      { "name": "Browser Automation", "icon": "assets/images/icons/tech/selenium.svg" },
+      { "name": "Workflow", "icon": "assets/images/icons/tech/workflow.svg" }
+    ],
+    "tags": ["Recruitment", "Browser automation"],
+    "links": {}
   },
   {
     "slug": "erpnext-frappe-solutions",
     "search_title": "ERPNext & Frappe Application Development",
     "name": "ERPNext & Frappe Solutions",
-    "group": "ERP",
+    "group": "ERP & Frappe",
+    "featured": true,
     "category": "Case study in preparation",
     "illustration": "erp",
     "desc": "An upcoming case study on ERPNext implementation and customization, with a focus on how Frappe applications support business workflows.",
     "overview": "This case study is reserved for a closer look at ERPNext customization and the role of Frappe applications in a business workflow.",
-    "tags": ["ERPNext", "Frappe", "Python"]
+    "problem": "Standard ERP screens rarely align 100% with every organization's approval flows, custom records, and operational reporting needs.",
+    "solution": "Tailored ERPNext implementations combined with custom Frappe Framework applications, DocTypes, Python server logic, and API integrations.",
+    "features": [
+      "ERPNext module configuration and consulting",
+      "Custom Frappe Framework applications and DocTypes",
+      "Workflow customization aligned to real business operations",
+      "REST API integration with external services"
+    ],
+    "workflow": ["Process Discovery", "ERPNext Config", "Custom Frappe App", "Team Adoption"],
+    "status_note": "Full detailed case study is currently in preparation to ensure client confidentiality and verified documentation.",
+    "tech_icons": [
+      { "name": "ERPNext", "icon": "assets/images/brands/erpnext.svg", "badge": true },
+      { "name": "Frappe", "icon": "assets/images/brands/frappe.svg", "badge": true },
+      { "name": "Python", "icon": "assets/images/icons/tech/python.svg" }
+    ],
+    "tags": ["ERPNext", "Frappe", "Python"],
+    "links": {}
   },
   {
     "slug": "real-estate-crm",
     "name": "Real Estate CRM",
-    "group": "ERP",
+    "group": "ERP & Frappe",
+    "featured": false,
     "category": "Case study in preparation",
     "illustration": "crm",
     "desc": "A planned case study exploring customer relationship management in real estate, with a focus on CRM workflows and integrations.",
     "overview": "The intended focus is CRM workflows and integrations in the real estate sector. Project-specific contributions and results are pending confirmation.",
-    "tags": ["CRM", "Integrations"]
+    "problem": "Real estate teams manage multi-stage buyer inquiries, follow-ups, and property coordination that benefit from structured CRM pipelines.",
+    "solution": "Planned write-up detailing CRM workflow architecture, ERP alignment, and integration patterns without disclosing confidential client specifics.",
+    "features": [
+      "CRM workflow modeling and lead pipeline concepts",
+      "Integration patterns connecting CRM and enterprise records",
+      "Structured customer follow-up coordination"
+    ],
+    "workflow": ["Lead Intake", "CRM Pipeline", "Workflow Rules", "ERP Integration"],
+    "status_note": "Project-specific contributions and verified outcomes are pending confirmation before full publication.",
+    "tech_icons": [
+      { "name": "Frappe CRM", "icon": "assets/images/brands/frappe.svg", "badge": true },
+      { "name": "ERPNext", "icon": "assets/images/brands/erpnext.svg", "badge": true },
+      { "name": "REST APIs", "icon": "assets/images/icons/tech/restapi.svg", "mono": true }
+    ],
+    "tags": ["CRM", "Integrations"],
+    "links": {}
   },
   {
     "slug": "election-fulcrum",
     "name": "Election Fulcrum",
     "search_title": "Election Fulcrum – Online Election Management System",
+    "group": "Academic Projects",
+    "featured": false,
     "category": "Web application",
     "image": "votingsystem",
     "image_size": [554, 318],
     "desc": "An online election system for candidate registration, document verification and election administration.",
     "overview": "The application brings candidate records and verification into a single administrative workflow. Its design includes separate credentials for candidates and voters.",
-    "tags": [
-      "Candidate registration",
-      "Document verification",
-      "Election administration"
+    "problem": "Traditional paper-based election registration and manual document checks are time-consuming and harder to track transparently.",
+    "solution": "A centralized online election management web application separating candidate registration, administrator verification, and voter access.",
+    "features": [
+      "Separate credential flows for candidates and voters",
+      "Candidate registration and document verification workflow",
+      "Centralized election administration dashboard"
     ],
+    "workflow": ["Registration", "Document Check", "Admin Approval", "Election Access"],
+    "tech_icons": [
+      { "name": "HTML5", "icon": "assets/images/icons/tech/html5.svg" },
+      { "name": "CSS3", "icon": "assets/images/icons/tech/css3.svg" },
+      { "name": "JavaScript", "icon": "assets/images/icons/tech/javascript.svg" }
+    ],
+    "tags": ["Candidate registration", "Document verification", "Election administration"],
     "links": {}
   },
   {
     "slug": "hotel-management",
     "name": "Hotel Management System",
+    "group": "Academic Projects",
+    "featured": false,
     "category": "Business software",
     "image": "hotel",
     "image_size": [1160, 520],
     "desc": "A hotel management system that connects guest check-in, check-out and room assignments at the front desk with room-status updates for housekeeping.",
     "overview": "The project covers check-in and check-out, room assignments and room-status updates for housekeeping staff.",
-    "tags": [
-      "Hospitality",
-      "Operations"
+    "problem": "Front-desk staff and housekeeping teams need synchronized visibility into room availability to avoid delays during guest transitions.",
+    "solution": "An integrated hospitality management interface unifying check-in/check-out records, room assignments, and live housekeeping status tracking.",
+    "features": [
+      "Guest check-in and check-out management",
+      "Room assignment tracking at the front desk",
+      "Housekeeping room-status updates"
     ],
+    "tech_icons": [
+      { "name": "Java", "icon": "assets/images/icons/tech/java.svg" },
+      { "name": "MySQL", "icon": "assets/images/icons/tech/mysql.svg" }
+    ],
+    "tags": ["Hospitality", "Operations"],
     "links": {}
   },
   {
     "slug": "mental-health-awareness",
     "name": "Children’s Mental Health Website",
+    "group": "Academic Projects",
+    "featured": false,
     "category": "Educational website",
     "image": "mentalhealthweb",
     "image_size": [1160, 555],
     "desc": "An educational website about children’s mental health that brings introductory reading, yoga tips and wellbeing videos together in one place.",
     "overview": "The site organizes introductory reading, yoga tips and videos in one place for visitors exploring mental wellbeing.",
-    "tags": [
-      "Education",
-      "Web design"
+    "problem": "Helpful introductory resources on children’s emotional wellbeing are often scattered across unrelated websites.",
+    "solution": "A calm, approachable educational portal organizing reading materials, yoga tips, and curated wellbeing videos in one clear experience.",
+    "features": [
+      "Structured introductory reading resources",
+      "Yoga tips and calming wellbeing guidance",
+      "Organized video resources in a single accessible hub"
     ],
+    "tech_icons": [
+      { "name": "HTML5", "icon": "assets/images/icons/tech/html5.svg" },
+      { "name": "CSS3", "icon": "assets/images/icons/tech/css3.svg" },
+      { "name": "JavaScript", "icon": "assets/images/icons/tech/javascript.svg" }
+    ],
+    "tags": ["Education", "Web design"],
     "links": {}
   },
   {
     "slug": "mental-health-app",
     "name": "Children’s Mental Health Application",
+    "group": "Academic Projects",
+    "featured": false,
     "category": "Web application",
     "image": "mentalapp",
     "image_size": [1160, 652],
     "desc": "A children’s mental health web application that organizes self-reported questionnaire responses about anxiety, depression and stress by topic.",
     "overview": "The application groups self-reported responses by topic. The project focuses on the questionnaire experience and the organization of responses.",
-    "tags": [
-      "Questionnaires",
-      "Wellbeing"
+    "problem": "Unstructured wellbeing questionnaires make it difficult to review responses cleanly across distinct emotional topics.",
+    "solution": "A topic-organized questionnaire web application separating self-reported responses across anxiety, depression, and stress categories.",
+    "features": [
+      "Guided self-reported questionnaire interface",
+      "Topic-based organization for anxiety, depression, and stress",
+      "Clear, accessible layout focused on readability"
     ],
+    "tech_icons": [
+      { "name": "HTML5", "icon": "assets/images/icons/tech/html5.svg" },
+      { "name": "CSS3", "icon": "assets/images/icons/tech/css3.svg" },
+      { "name": "JavaScript", "icon": "assets/images/icons/tech/javascript.svg" }
+    ],
+    "tags": ["Questionnaires", "Wellbeing"],
     "links": {}
   },
   {
     "slug": "personal-portfolio",
     "name": "Personal Portfolio",
+    "group": "Academic Projects",
+    "featured": false,
     "category": "Personal website",
     "image": "portfolio-v1",
     "image_size": [1160, 652],
     "desc": "An earlier version of my developer portfolio built with HTML, CSS and JavaScript to showcase project previews, technical skills and career experience.",
     "overview": "This edition collected project previews, technology skills and career information in a static portfolio.",
-    "tags": [
-      "HTML & CSS",
-      "JavaScript"
+    "problem": "Needed a dedicated personal web presence to consolidate early projects, technical skills, and internship history.",
+    "solution": "A static HTML, CSS, and JavaScript developer website built before evolving into the current custom-designed portfolio.",
+    "features": [
+      "Project preview showcase and skills overview",
+      "Responsive layout built with core web technologies",
+      "Milestone stepping stone to the current redesigned portfolio"
     ],
+    "tech_icons": [
+      { "name": "HTML5", "icon": "assets/images/icons/tech/html5.svg" },
+      { "name": "CSS3", "icon": "assets/images/icons/tech/css3.svg" },
+      { "name": "JavaScript", "icon": "assets/images/icons/tech/javascript.svg" }
+    ],
+    "tags": ["HTML & CSS", "JavaScript"],
     "links": {}
   }
 ]

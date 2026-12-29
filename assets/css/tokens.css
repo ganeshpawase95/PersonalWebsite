@@ -1,0 +1,147 @@
+/* Self-hosted variable WOFF2 fonts */
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../fonts/spacegrotesk.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../fonts/jetbrainsmono.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+}
+
+/* Dark theme (default) */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #080810;
+  --bg-secondary: #10101C;
+  --surface: #171726;
+  --surface-elevated: rgba(23, 23, 38, 0.78);
+  --surface-solid: #171726;
+  --glass-bg: rgba(16, 16, 28, 0.68);
+  --glass-strong: rgba(16, 16, 28, 0.86);
+
+  --accent: #8B5CF6;
+  --accent-2: #22D3EE;
+  --accent-3: #6366F1;
+  --accent-soft: rgba(139, 92, 246, 0.14);
+  --accent-2-soft: rgba(34, 211, 238, 0.12);
+  --accent-3-soft: rgba(99, 102, 241, 0.14);
+
+  --text: #F5F5FF;
+  --text-secondary: #A1A1B5;
+  --text-muted: #8484A0;
+
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-glow: rgba(139, 92, 246, 0.45);
+
+  --grad-brand: linear-gradient(110deg, #8B5CF6 0%, #6366F1 48%, #22D3EE 100%);
+  --grad-text: linear-gradient(108deg, #C4B5FD 0%, #8B5CF6 36%, #6366F1 64%, #22D3EE 100%);
+  --grad-surface: linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.01));
+  --grad-border: linear-gradient(135deg, rgba(139, 92, 246, 0.55), rgba(99, 102, 241, 0.25), rgba(34, 211, 238, 0.55));
+
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 12px 36px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.52);
+  --shadow-glow: 0 0 40px rgba(139, 92, 246, 0.2), 0 0 80px rgba(34, 211, 238, 0.08);
+
+  --mesh-a: rgba(139, 92, 246, 0.16);
+  --mesh-b: rgba(34, 211, 238, 0.12);
+  --mesh-c: rgba(99, 102, 241, 0.14);
+  --grid-line: rgba(255, 255, 255, 0.035);
+  --spotlight: rgba(139, 92, 246, 0.16);
+  --icon-chip-bg: rgba(255, 255, 255, 0.05);
+  --selection-bg: rgba(139, 92, 246, 0.42);
+  --selection-fg: #FFFFFF;
+}
+
+/* Light theme — individually crafted editorial look */
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #F7F7FC;
+  --bg-secondary: #FFFFFF;
+  --surface: #F0EFF8;
+  --surface-elevated: rgba(255, 255, 255, 0.86);
+  --surface-solid: #FFFFFF;
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-strong: rgba(255, 255, 255, 0.94);
+
+  --accent: #6D28D9;
+  --accent-2: #0891B2;
+  --accent-3: #4F46E5;
+  --accent-soft: rgba(109, 40, 217, 0.09);
+  --accent-2-soft: rgba(8, 145, 178, 0.1);
+  --accent-3-soft: rgba(79, 70, 229, 0.09);
+
+  --text: #12121C;
+  --text-secondary: #62627A;
+  --text-muted: #52526B;
+
+  --border: #E4E4EF;
+  --border-strong: #CBCBDD;
+  --border-glow: rgba(109, 40, 217, 0.35);
+
+  --grad-brand: linear-gradient(110deg, #6D28D9 0%, #4F46E5 50%, #0891B2 100%);
+  --grad-text: linear-gradient(108deg, #5B21B6 0%, #6D28D9 38%, #4F46E5 68%, #0E7490 100%);
+  --grad-surface: linear-gradient(145deg, rgba(255, 255, 255, 0.95), rgba(240, 239, 248, 0.75));
+  --grad-border: linear-gradient(135deg, rgba(109, 40, 217, 0.45), rgba(79, 70, 229, 0.2), rgba(8, 145, 178, 0.45));
+
+  --shadow-sm: 0 2px 12px rgba(18, 18, 28, 0.05);
+  --shadow-md: 0 10px 30px rgba(18, 18, 28, 0.08);
+  --shadow-lg: 0 24px 56px rgba(18, 18, 28, 0.12);
+  --shadow-glow: 0 12px 36px rgba(109, 40, 217, 0.14), 0 4px 20px rgba(8, 145, 178, 0.09);
+
+  --mesh-a: rgba(109, 40, 217, 0.09);
+  --mesh-b: rgba(8, 145, 178, 0.09);
+  --mesh-c: rgba(79, 70, 229, 0.07);
+  --grid-line: rgba(18, 18, 28, 0.045);
+  --spotlight: rgba(109, 40, 217, 0.1);
+  --icon-chip-bg: rgba(18, 18, 28, 0.045);
+  --selection-bg: rgba(109, 40, 217, 0.18);
+  --selection-fg: #12121C;
+}
+
+/* Shared design tokens */
+:root {
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+  --space-section: clamp(4.5rem, 8vw, 7.5rem);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 620ms;
+
+  --container: min(1240px, calc(100% - clamp(2rem, 6vw, 4.5rem)));
+}

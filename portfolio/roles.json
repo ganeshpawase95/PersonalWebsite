@@ -1,27 +1,66 @@
 [
-  [
-    "Junior Software Engineer",
-    "Neptron Technologies",
-    "Jan 2025 – Present"
-  ],
-  [
-    "Full-Stack Developer Intern",
-    "Nebula Technology",
-    "Sep 2024 – Jan 2025"
-  ],
-  [
-    "Web Developer and Designer Intern",
-    "Code Clause",
-    "Jul 2023 – Aug 2023"
-  ],
-  [
-    "Web Developer Intern",
-    "CodSoft",
-    "Jun 2023 – Jul 2023"
-  ],
-  [
-    "Web Developer Intern",
-    "Bharat Intern",
-    "Jun 2023 – Jul 2023"
-  ]
+  {
+    "title": "Junior Software Engineer",
+    "company": "Neptron Technologies",
+    "location": "Navi Mumbai, India",
+    "date": "Jan 2025 – Present",
+    "current": true,
+    "summary": "Building and maintaining full-stack enterprise applications, ERPNext implementations, custom Frappe applications, and automation workflows for production teams.",
+    "highlights": [
+      "Developing Angular frontend interfaces integrated with ASP.NET Core Web API and SQL Server backends.",
+      "Implementing and customizing ERPNext modules and building custom Frappe applications with Python.",
+      "Designing REST API integrations and exploring AI and browser-based business process automation.",
+      "Managing VPS deployments, GitHub Actions CI/CD workflows, Linux server administration, and production maintenance."
+    ],
+    "tech": ["Angular", "ASP.NET Core", "SQL Server", "ERPNext", "Frappe", "Python", "GitHub Actions", "Linux"]
+  },
+  {
+    "title": "Full-Stack Developer Intern",
+    "company": "Nebula Technology",
+    "location": "India",
+    "date": "Sep 2024 – Jan 2025",
+    "current": false,
+    "summary": "Contributed across frontend and backend application development, strengthening practical full-stack architecture and API integration skills.",
+    "highlights": [
+      "Built responsive web interfaces and integrated backend API endpoints.",
+      "Collaborated on feature delivery, debugging, and iterative improvements."
+    ],
+    "tech": ["Angular", "TypeScript", "REST APIs", "Git"]
+  },
+  {
+    "title": "Web Developer and Designer Intern",
+    "company": "Code Clause",
+    "location": "Remote",
+    "date": "Jul 2023 – Aug 2023",
+    "current": false,
+    "summary": "Designed and built responsive web pages focusing on clean layouts, visual consistency, and browser compatibility.",
+    "highlights": [
+      "Created responsive UI components using HTML5, CSS3, and JavaScript."
+    ],
+    "tech": ["HTML5", "CSS3", "JavaScript"]
+  },
+  {
+    "title": "Web Developer Intern",
+    "company": "CodSoft",
+    "location": "Remote",
+    "date": "Jun 2023 – Jul 2023",
+    "current": false,
+    "summary": "Completed hands-on frontend web development tasks strengthening core layout and JavaScript fundamentals.",
+    "highlights": [
+      "Developed interactive static web pages and responsive layouts."
+    ],
+    "tech": ["HTML5", "CSS3", "JavaScript"]
+  },
+  {
+    "title": "Web Developer Intern",
+    "company": "Bharat Intern",
+    "location": "Remote",
+    "date": "Jun 2023 – Jul 2023",
+    "current": false,
+    "summary": "Built practical web development projects covering responsive layout design and client-side interactivity.",
+    "highlights": [
+      "Implemented clean HTML/CSS templates and JavaScript interactions."
+    ],
+    "tech": ["HTML5", "CSS3", "JavaScript"]
+  }
 ]

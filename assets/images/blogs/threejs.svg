@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <defs>
+    <radialGradient id="b1-bg" cx="55%" cy="45%" r="70%">
+      <stop stop-color="#2E1065"/><stop offset=".55" stop-color="#10101C"/><stop offset="1" stop-color="#080810"/>
+    </radialGradient>
+    <linearGradient id="b1-g" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#b1-bg)"/>
+  <g opacity=".15" stroke="#6366F1" stroke-width="1">
+    <path d="M0 80h640M0 160h640M0 240h640M160 0v320M320 0v320M480 0v320"/>
+  </g>
+  <ellipse cx="320" cy="160" rx="190" ry="62" stroke="#22D3EE" stroke-opacity=".35" transform="rotate(-14 320 160)"/>
+  <ellipse cx="320" cy="160" rx="150" ry="48" stroke="#8B5CF6" stroke-opacity=".35" transform="rotate(18 320 160)"/>
+  <!-- Wireframe isometric cube -->
+  <polygon points="320,76 402,122 402,210 320,256 238,210 238,122" fill="#8B5CF6" fill-opacity=".14" stroke="url(#b1-g)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M238 122l82 46 82-46M320 168v88" stroke="url(#b1-g)" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="320" cy="76" r="5" fill="#22D3EE"/>
+  <circle cx="402" cy="122" r="5" fill="#8B5CF6"/>
+  <circle cx="238" cy="122" r="5" fill="#8B5CF6"/>
+  <circle cx="320" cy="256" r="5" fill="#22D3EE"/>
+  <text x="36" y="48" fill="#A5F3FC" font-family="monospace" font-size="12" letter-spacing="2">SCENE · CAMERA · RENDERER</text>
+</svg>

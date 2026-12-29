@@ -33,6 +33,20 @@ def social_meta(url, title, description):
     return "\n  ".join(tags)
 
 
+def _skill_names(skills):
+    """Flatten either categorized skill objects or legacy tuples into unique names."""
+    names = []
+    for entry in skills:
+        if isinstance(entry, dict) and "items" in entry:
+            for item in entry["items"]:
+                if item["name"] not in names:
+                    names.append(item["name"])
+        elif isinstance(entry, (list, tuple)) and len(entry) >= 2:
+            if entry[1] not in names:
+                names.append(entry[1])
+    return names
+
+
 def schema(url, title, skills):
     site_id, person_id = HOME + "#website", HOME + "#person"
     if url == HOME:
@@ -43,7 +57,7 @@ def schema(url, title, skills):
             "worksFor": {"@type": "Organization", "name": "Neptron Technologies"},
             "sameAs": ["https://github.com/ganeshpawase95", "https://www.linkedin.com/in/ganeshpawase/",
                        "https://dev.to/ganeshpawase95"],
-            "knowsAbout": [name for _, name, _ in skills],
+            "knowsAbout": _skill_names(skills),
         }
         graph = [
             {"@type": "WebSite", "@id": site_id, "url": HOME, "name": "Ganesh Pawase",

@@ -1,9 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 245" fill="none" stroke="#88bcbf" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-  <path d="m106 150 116 49 123-47-116-48Z" fill="#1b3e4d"/>
-  <path d="m125 157 1 10 96 41 102-38v-10M222 199v9" stroke="#44847e"/>
-  <path d="m145 93 22-12 22 12-22 12Zm0 0v26l22 14 22-14V93m-22 12v28" fill="#294a6b" stroke="#88bffa"/>
-  <circle cx="226" cy="86" r="22" fill="#326f70" stroke="#97f0d3"/>
-  <path d="m273 120 25-42 19 43-25 13Z" fill="#506192" stroke="#b5cafa"/>
-  <path d="M166 140v11l27 11m34-46v39m68-16v10l-35 13" stroke="#7fdcc3" stroke-dasharray="3 5"/>
-  <rect x="208" y="152" width="37" height="16" rx="5" fill="#275e59"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <radialGradient id="c2-bg" cx="55%" cy="40%" r="72%">
+      <stop stop-color="#172554"/><stop offset=".6" stop-color="#10101C"/><stop offset="1" stop-color="#080810"/>
+    </radialGradient>
+    <linearGradient id="c2-g" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#c2-bg)"/>
+  <g opacity=".16" stroke="#22D3EE" stroke-width="1">
+    <path d="M0 90h640M0 180h640M0 270h640M160 0v360M320 0v360M480 0v360"/>
+  </g>
+  <!-- Classification planes -->
+  <rect x="82" y="76" width="160" height="208" rx="18" fill="#171726" fill-opacity=".86" stroke="#8B5CF6" stroke-opacity=".45"/>
+  <text x="108" y="108" fill="#A1A1B5" font-family="monospace" font-size="12">GROUP A · CIRCLE</text>
+  <circle cx="136" cy="158" r="18" fill="#22D3EE" fill-opacity=".35" stroke="#22D3EE" stroke-width="2"/>
+  <circle cx="192" cy="182" r="24" fill="#22D3EE" fill-opacity=".22" stroke="#22D3EE" stroke-width="2"/>
+  <circle cx="144" cy="232" r="13" fill="#22D3EE" fill-opacity=".5"/>
+
+  <rect x="398" y="76" width="160" height="208" rx="18" fill="#171726" fill-opacity=".86" stroke="#22D3EE" stroke-opacity=".45"/>
+  <text x="424" y="108" fill="#A1A1B5" font-family="monospace" font-size="12">GROUP B · POLY</text>
+  <rect x="434" y="138" width="36" height="36" rx="6" fill="#8B5CF6" fill-opacity=".35" stroke="#8B5CF6" stroke-width="2"/>
+  <polygon points="502,174 528,224 476,224" fill="#6366F1" fill-opacity=".35" stroke="#A78BFA" stroke-width="2"/>
+  <rect x="430" y="218" width="26" height="26" rx="4" fill="#8B5CF6" fill-opacity=".5"/>
+
+  <!-- Center ML Core -->
+  <circle cx="320" cy="180" r="56" fill="#171726" stroke="url(#c2-g)" stroke-width="2.5"/>
+  <circle cx="320" cy="180" r="40" stroke="#22D3EE" stroke-opacity=".35" stroke-dasharray="5 5"/>
+  <path d="M320 154l7.5 18.5L346 180l-18.5 7.5L320 206l-7.5-18.5L294 180l18.5-7.5L320 154z" fill="url(#c2-g)"/>
+  <!-- Connectors -->
+  <path d="M242 180h22M376 180h22" stroke="url(#c2-g)" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="264" cy="180" r="4" fill="#22D3EE"/>
+  <circle cx="376" cy="180" r="4" fill="#8B5CF6"/>
+  <rect x="274" y="262" width="92" height="26" rx="13" fill="#171726" stroke="#6366F1" stroke-opacity=".6"/>
+  <text x="291" y="279" fill="#F5F5FF" font-family="monospace" font-size="11">SIZE · SHAPE</text>
 </svg>

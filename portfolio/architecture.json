@@ -1,0 +1,91 @@
+[
+  {
+    "id": "fullstack",
+    "title": "Full-Stack Enterprise Architecture",
+    "subtitle": "Clean separation of concerns from browser UI to relational storage",
+    "accent": "violet",
+    "layers": [
+      {
+        "step": "01",
+        "name": "Angular Frontend",
+        "role": "Presentation & State",
+        "icon": "assets/images/icons/tech/angular.svg",
+        "detail": "Component-driven SPA with TypeScript, reactive forms, routing, and typed HTTP services consuming REST endpoints."
+      },
+      {
+        "step": "02",
+        "name": "ASP.NET Core Web API",
+        "role": "HTTP Gateway & Middleware",
+        "icon": "assets/images/icons/tech/dotnetcore.svg",
+        "detail": "Handles routing, authentication middleware, request validation, CORS policy, logging, and structured JSON responses."
+      },
+      {
+        "step": "03",
+        "name": "Controller Layer",
+        "role": "Endpoint Orchestration",
+        "icon": "assets/images/icons/tech/restapi.svg",
+        "mono": true,
+        "detail": "Thin API controllers mapping HTTP verbs and DTOs to application services while enforcing clean status codes."
+      },
+      {
+        "step": "04",
+        "name": "Service Layer",
+        "role": "Business Logic",
+        "icon": "assets/images/icons/tech/csharp.svg",
+        "detail": "Encapsulates domain rules, ERP/external integrations, validation workflows, and transaction orchestration."
+      },
+      {
+        "step": "05",
+        "name": "Repository Layer",
+        "role": "Data Access Abstraction",
+        "icon": "assets/images/icons/tech/workflow.svg",
+        "detail": "Isolates query execution, parameterized commands, and data mapping from business services for maintainability."
+      },
+      {
+        "step": "06",
+        "name": "SQL Server",
+        "role": "Persistent Storage",
+        "icon": "assets/images/icons/tech/sqlserver.svg",
+        "detail": "Normalized relational schemas, indexed queries, and operational reporting managed through SSMS."
+      }
+    ]
+  },
+  {
+    "id": "erp-automation",
+    "title": "ERPNext & Automation Pipeline",
+    "subtitle": "Connecting custom Frappe apps, Python workflows, and structured business data",
+    "accent": "cyan",
+    "layers": [
+      {
+        "step": "01",
+        "name": "Structured Input",
+        "role": "Excel / Web Triggers",
+        "icon": "assets/images/icons/tech/excel.svg",
+        "detail": "Accepts business spreadsheets, DocType events, or scheduled triggers to initiate automated processing."
+      },
+      {
+        "step": "02",
+        "name": "Python & Frappe Engine",
+        "role": "Workflow Orchestration",
+        "icon": "assets/images/brands/frappe.svg",
+        "badge": true,
+        "detail": "Custom Frappe apps, hooks, and Python scripts enforce business rules and coordinate external integrations."
+      },
+      {
+        "step": "03",
+        "name": "Browser & AI Automation",
+        "role": "Extraction & Classification",
+        "icon": "assets/images/icons/tech/ai.svg",
+        "detail": "Runs authorized browser research, document retrieval, or feature-based ML classification tasks."
+      },
+      {
+        "step": "04",
+        "name": "ERPNext / Output",
+        "role": "Structured Delivery",
+        "icon": "assets/images/brands/erpnext.svg",
+        "badge": true,
+        "detail": "Syncs clean, structured records into ERPNext modules or generates formatted Excel reports ready for teams."
+      }
+    ]
+  }
+]

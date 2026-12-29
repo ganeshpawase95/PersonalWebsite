@@ -1,20 +1,89 @@
 [
-  ["terminal", "ASP.NET Core", "C# and Web API development"],
-  ["angular", "Angular", "Component-based interfaces"],
-  ["db", "SQL Server", "Relational data and SSMS"],
-  ["erpnext", "ERPNext", "Implementation and consulting"],
-  ["frappe", "Frappe Framework", "Custom business applications"],
-  ["terminal", "Python", "Backend development and automation"],
-  ["network", "REST APIs", "Service design and integration"],
-  ["code", "TypeScript", "Typed JavaScript applications"],
-  ["code", "JavaScript", "Interactive web development"],
-  ["file", "HTML5", "Semantic page structure"],
-  ["layers", "CSS3", "Responsive layouts and styling"],
-  ["git", "Git", "Version control"],
-  ["github", "GitHub", "Code review and collaboration"],
-  ["git", "GitHub Actions", "CI/CD workflows"],
-  ["box", "Deployment", "Application releases"],
-  ["terminal", "Maintenance", "Monitoring and support"],
-  ["webrtc", "WebRTC", "Real-time browser communication"],
-  ["network", "AI & Automation", "Classification and research workflows"]
+  {
+    "id": "frontend",
+    "title": "Frontend Development",
+    "accent": "cyan",
+    "description": "Responsive, component-driven web interfaces with clean architecture and modern UX.",
+    "span": "wide",
+    "items": [
+      { "name": "Angular", "note": "Component-based SPAs", "icon": "assets/images/icons/tech/angular.svg", "mono": false },
+      { "name": "TypeScript", "note": "Typed web applications", "icon": "assets/images/icons/tech/typescript.svg", "mono": false },
+      { "name": "JavaScript", "note": "Interactive UI & ESNext", "icon": "assets/images/icons/tech/javascript.svg", "mono": false },
+      { "name": "HTML5", "note": "Semantic & accessible markup", "icon": "assets/images/icons/tech/html5.svg", "mono": false },
+      { "name": "CSS3", "note": "Responsive grids & motion", "icon": "assets/images/icons/tech/css3.svg", "mono": false }
+    ]
+  },
+  {
+    "id": "backend",
+    "title": "Backend Development",
+    "accent": "violet",
+    "description": "Layered API architecture, business logic services, and Python scripting.",
+    "span": "normal",
+    "items": [
+      { "name": "ASP.NET Core", "note": "Web API development", "icon": "assets/images/icons/tech/dotnetcore.svg", "mono": false },
+      { "name": "C#", "note": "Backend services & OOP", "icon": "assets/images/icons/tech/csharp.svg", "mono": false },
+      { "name": "Python", "note": "APIs & automation scripts", "icon": "assets/images/icons/tech/python.svg", "mono": false },
+      { "name": "REST APIs", "note": "Service design & integration", "icon": "assets/images/icons/tech/restapi.svg", "mono": true }
+    ]
+  },
+  {
+    "id": "database",
+    "title": "Database Technologies",
+    "accent": "indigo",
+    "description": "Relational data modeling, querying, and day-to-day database administration.",
+    "span": "normal",
+    "items": [
+      { "name": "SQL Server", "note": "Relational data & queries", "icon": "assets/images/icons/tech/sqlserver.svg", "mono": false },
+      { "name": "SSMS", "note": "Management & querying", "icon": "assets/images/icons/tech/ssms.svg", "mono": false },
+      { "name": "MySQL", "note": "Foundational knowledge", "icon": "assets/images/icons/tech/mysql.svg", "mono": false }
+    ]
+  },
+  {
+    "id": "erp",
+    "title": "ERP & Enterprise Systems",
+    "accent": "violet",
+    "description": "End-to-end ERPNext consulting, Frappe customization, and business workflow engineering.",
+    "span": "wide",
+    "items": [
+      { "name": "ERPNext", "note": "Implementation & consulting", "icon": "assets/images/brands/erpnext.svg", "mono": false, "badge": true },
+      { "name": "Frappe Framework", "note": "Custom business apps", "icon": "assets/images/brands/frappe.svg", "mono": false, "badge": true },
+      { "name": "Frappe CRM", "note": "Workflow customization", "icon": "assets/images/brands/frappe.svg", "mono": false, "badge": true },
+      { "name": "Frappe HR", "note": "HR process support", "icon": "assets/images/brands/frappe.svg", "mono": false, "badge": true },
+      { "name": "Custom Frappe Apps", "note": "DocTypes, hooks & APIs", "icon": "assets/images/icons/tech/python.svg", "mono": false },
+      { "name": "ERP Workflows", "note": "Tailored team setups", "icon": "assets/images/icons/tech/workflow.svg", "mono": false }
+    ]
+  },
+  {
+    "id": "ai",
+    "title": "AI & Automation",
+    "accent": "cyan",
+    "description": "Applied AI classification, real-time WebRTC communication, and browser/data automation.",
+    "span": "normal",
+    "items": [
+      { "name": "AI Applications", "note": "Item classification models", "icon": "assets/images/icons/tech/ai.svg", "mono": false },
+      { "name": "WebRTC", "note": "Real-time browser calls", "icon": "assets/images/brands/webrtc.svg", "mono": false, "badge": true },
+      { "name": "Browser Automation", "note": "Research & workflow bots", "icon": "assets/images/icons/tech/selenium.svg", "mono": false },
+      { "name": "Excel Processing", "note": "Structured I/O pipelines", "icon": "assets/images/icons/tech/excel.svg", "mono": false },
+      { "name": "Workflow Automation", "note": "Process & data extraction", "icon": "assets/images/icons/tech/workflow.svg", "mono": false }
+    ]
+  },
+  {
+    "id": "devops",
+    "title": "DevOps & Development Tools",
+    "accent": "indigo",
+    "description": "Version control, CI/CD release workflows, Linux VPS hosting, and production maintenance.",
+    "span": "wide",
+    "items": [
+      { "name": "Git", "note": "Version control", "icon": "assets/images/icons/tech/git.svg", "mono": false },
+      { "name": "GitHub", "note": "Review & collaboration", "icon": "assets/images/icons/tech/github.svg", "mono": true },
+      { "name": "GitHub Actions", "note": "CI/CD pipelines", "icon": "assets/images/icons/tech/githubactions.svg", "mono": false },
+      { "name": "Linux", "note": "Server administration", "icon": "assets/images/icons/tech/linux.svg", "mono": true },
+      { "name": "Ubuntu", "note": "VPS environment setup", "icon": "assets/images/icons/tech/ubuntu.svg", "mono": false },
+      { "name": "Nginx", "note": "Reverse proxy basics", "icon": "assets/images/icons/tech/nginx.svg", "mono": false },
+      { "name": "Docker", "note": "Container basics", "icon": "assets/images/icons/tech/docker.svg", "mono": false },
+      { "name": "AWS", "note": "Foundational knowledge", "icon": "assets/images/icons/tech/aws.svg", "mono": false, "invert_soft": true },
+      { "name": "VPS Deployment", "note": "Production releases", "icon": "assets/images/icons/tech/server.svg", "mono": false },
+      { "name": "SSL & Certbot", "note": "HTTPS configuration", "icon": "assets/images/icons/tech/letsencrypt.svg", "mono": true }
+    ]
+  }
 ]

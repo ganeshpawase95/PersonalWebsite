@@ -1,46 +1,227 @@
-<section class="hero" id="home" aria-labelledby="intro">
+<section class="hero bg-grid" id="home" aria-labelledby="intro">
   <div class="shell hero-layout">
-    <div class="intro-copy">
-      <p class="eyebrow"><span class="rule"></span>Software engineering &amp; ERP consulting</p>
-      <h1 id="intro">Hi, I'm <span class="gradient">Ganesh</span><br> Pawase<span class="accent">.</span></h1>
-      <p class="role">Full-Stack Developer <span>&amp;</span><br class="phone-break"> ERPNext Consultant</p>
-      <p class="summary">I build web applications with Angular and ASP.NET Core, design REST APIs and customize ERPNext to fit the way teams work.</p>
-      <div class="actions"><a class="button primary" href="#projects">$grid Explore my work</a><a class="button secondary" href="https://www.linkedin.com/in/ganeshpawase/">$linkedin Connect on LinkedIn</a></div>
-      <p class="location">$pin Navi Mumbai, Maharashtra, India</p>
+    <div class="hero-copy">
+      <p class="hero-badge" data-hero-stagger><span class="pulse-dot" aria-hidden="true"></span>Hello, I'm Ganesh Pawase</p>
+      <h1 class="hero-title" id="intro" data-hero-stagger>
+        <span class="line">I Build.</span>
+        <span class="line gradient-text gradient-text-animated">I Automate.</span>
+        <span class="line line-indent">I Innovate<span class="accent-dot">.</span></span>
+      </h1>
+      <p class="hero-role" data-hero-stagger>Full-Stack Software Developer <span class="sep">|</span> ERPNext &amp; Frappe Developer <span class="sep">|</span> AI &amp; Automation</p>
+      <p class="hero-desc" data-hero-stagger>Building scalable enterprise applications, intelligent automation solutions and production-ready digital experiences.</p>
+      <div class="hero-actions" data-hero-stagger>
+        <a class="btn btn-primary" href="#projects" data-magnetic>$grid Explore My Work $arrow_right</a>
+        <a class="btn btn-secondary" href="assets/images/Ganesh%20Pawase%20Full-Stack%20Dev%20Resume.pdf" download data-magnetic>$download Download Resume</a>
+      </div>
+      <div class="hero-meta" data-hero-stagger>
+        <div class="social-row">
+          <a class="social-btn" href="https://github.com/ganeshpawase95" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">$github</a>
+          <a class="social-btn" href="https://www.linkedin.com/in/ganeshpawase/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">$linkedin</a>
+          <a class="social-btn" href="https://dev.to/ganeshpawase95" target="_blank" rel="noopener noreferrer" aria-label="Dev.to profile">$devto</a>
+          <a class="social-btn" href="mailto:itsganeshpawase@gmail.com" aria-label="Email Ganesh Pawase">$mail</a>
+        </div>
+        <span class="hero-location">$pin Navi Mumbai, Maharashtra, India</span>
+      </div>
     </div>
-    <div class="visual" role="img" aria-label="Angular, ASP.NET Core, SQL Server and ERPNext orbit a GP monogram">
-      <div class="orbit"></div><div class="orb"><span>&lt;GP/&gt;</span></div>
-      <span class="tech angular">$angular Angular</span><span class="tech dotnet"><b>.NET</b> ASP.NET Core</span>
-      <span class="tech sql">$db SQL Server</span><span class="tech erp"><img src="assets/images/brands/erpnext.svg" width="22" height="22" alt=""> ERPNext</span>
+
+    <div class="hero-stage" role="img" aria-label="Interactive 3D GP core surrounded by floating technology badges: Angular, ASP.NET Core, Python, Frappe, ERPNext, SQL Server, GitHub, AI, and WebRTC">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-fallback" aria-hidden="true">
+        <div class="fb-ring fb-ring-1"></div>
+        <div class="fb-ring fb-ring-2"></div>
+        <div class="fb-ring fb-ring-3"></div>
+        <div class="fb-core"><span>GP</span></div>
+      </div>
+      <div class="hero-orbit-chips" aria-hidden="true">
+        <span class="orbit-chip pos-1"><img src="assets/images/icons/tech/angular.svg" width="16" height="16" alt="">Angular</span>
+        <span class="orbit-chip pos-2"><img src="assets/images/icons/tech/dotnetcore.svg" width="16" height="16" alt="">.NET Core</span>
+        <span class="orbit-chip pos-3"><img src="assets/images/icons/tech/python.svg" width="16" height="16" alt="">Python</span>
+        <span class="orbit-chip pos-4"><span class="chip-mark"><img src="assets/images/brands/erpnext.svg" width="14" height="14" alt=""></span>ERPNext</span>
+        <span class="orbit-chip pos-5"><span class="chip-mark"><img src="assets/images/brands/frappe.svg" width="14" height="14" alt=""></span>Frappe</span>
+        <span class="orbit-chip pos-6"><img src="assets/images/icons/tech/sqlserver.svg" width="16" height="16" alt="">SQL Server</span>
+        <span class="orbit-chip pos-7"><img src="assets/images/icons/tech/ai.svg" width="16" height="16" alt="">AI &amp; ML</span>
+        <span class="orbit-chip pos-8"><span class="chip-mark"><img src="assets/images/brands/webrtc.svg" width="14" height="14" alt=""></span>WebRTC</span>
+      </div>
     </div>
   </div>
 </section>
-<div class="shell highlights" aria-label="Experience highlights">
-  <div><i class="metric-icon">$briefcase</i><p><strong><em>2+</em> years</strong><small>Development experience</small></p></div>
-  <div><i class="metric-icon">$layers</i><p><strong>Full-stack</strong><small>Frontend to backend</small></p></div>
-  <div><i class="metric-icon">$box</i><p><strong>ERPNext</strong><small>Implementation &amp; consulting</small></p></div>
+
+<div class="shell stats-strip" aria-label="Verified experience highlights" data-reveal-group>
+  <article class="glass-card stat-card">
+    <div class="stat-icon">$briefcase</div>
+    <div><strong><span data-count-to="2" data-count-suffix="+">2+</span> Years</strong><small>Software Development Experience</small></div>
+  </article>
+  <article class="glass-card stat-card">
+    <div class="stat-icon">$layers</div>
+    <div><strong>Full-Stack</strong><small>Angular, ASP.NET Core &amp; SQL</small></div>
+  </article>
+  <article class="glass-card stat-card">
+    <div class="stat-icon">$box</div>
+    <div><strong>Enterprise &amp; ERP</strong><small>ERPNext &amp; Custom Frappe Apps</small></div>
+  </article>
+  <article class="glass-card stat-card">
+    <div class="stat-icon">$sparkles</div>
+    <div><strong>AI &amp; Automation</strong><small>Workflows, Bots &amp; WebRTC</small></div>
+  </article>
 </div>
-<section class="band" id="about"><div class="shell section about">
-  <div><p class="eyebrow"><span class="rule"></span>About me</p><h2>Software for the<br><span class="gradient">way teams work.</span></h2></div>
-  <div class="body-copy"><p>I'm Ganesh Pawase, a full-stack software developer at Neptron Technologies. I connect Angular interfaces to SQL Server through ASP.NET Core Web API and use GitHub Actions for deployment and maintenance.</p><p>My ERPNext work covers implementation and customization. I build custom applications with Python and the Frappe Framework, and explore AI and business process automation in my <a class="text-link" href="/projects/">software projects</a>.</p><a class="text-link" href="assets/images/Ganesh%20Pawase%20Full-Stack%20Dev%20Resume.pdf">$file View résumé</a></div>
-</div></section>
-<section class="shell section" id="skills"><p class="eyebrow"><span class="rule"></span>Skills</p><h2>My toolkit<span class="accent">.</span></h2><div class="skill-grid">$skills</div></section>
-<section class="band" id="projects"><div class="shell section" id="work">
-  <div class="section-head"><div><p class="eyebrow"><span class="rule"></span>Portfolio</p><h2>Projects &amp; <span class="gradient">case studies.</span></h2></div><a class="text-link" href="/projects/">All projects <span class="count">$project_count</span></a></div>
-  $gallery
-</div></section>
-<section id="experience"><div class="shell section career">
-  <div><p class="eyebrow"><span class="rule"></span>Experience</p><h2>Career timeline<span class="accent">.</span></h2><a class="text-link" href="/experience/">Full experience</a></div>
-  <div class="timeline">$roles</div>
-</div></section>
-<section class="band" id="education"><div class="shell section career">
-  <div><h2>Education<span class="accent">.</span></h2></div>
-  <div class="timeline">
-    <article class="job"><span class="job-date">2021 – 2024</span><h3>Bachelor of Technology in Information Technology</h3><p>Bharati Vidyapeeth Deemed University, Navi Mumbai</p></article>
-    <article class="job"><span class="job-date">2019 – 2021</span><h3>Diploma in Information Technology</h3><p>DTE</p></article>
+
+<section class="section section-band" id="about">
+  <div class="shell about-grid">
+    <div class="portrait-stage" data-reveal>
+      <div class="portrait-orbit" aria-hidden="true"></div>
+      <div class="portrait-orbit portrait-orbit-2" aria-hidden="true"></div>
+      <div class="portrait-frame">
+        <div class="portrait-inner">
+          <img src="assets/images/ganesh-pawase.png" width="1122" height="1402" alt="Ganesh Pawase — Full-Stack Software Developer" loading="lazy">
+          <div class="portrait-caption">
+            <strong>Ganesh Pawase</strong>
+            <span>Neptron Tech</span>
+          </div>
+        </div>
+      </div>
+      <span class="portrait-badge top-right"><img src="assets/images/icons/tech/angular.svg" width="16" height="16" alt="">Full-Stack Dev</span>
+      <span class="portrait-badge bottom-left"><img src="assets/images/brands/erpnext.svg" width="16" height="16" alt="">ERPNext &amp; Frappe</span>
+    </div>
+
+    <div class="about-copy" data-reveal>
+      <p class="eyebrow"><span class="eyebrow-dot"></span>About Me</p>
+      <h2 class="section-title">Engineering software for <span class="gradient-text">real business impact.</span></h2>
+      <p style="margin-top:1.25rem;">I'm <strong>Ganesh Pawase</strong>, a Full-Stack Software Developer at <strong>Neptron Technologies</strong> with 2+ years of hands-on experience designing, developing, and maintaining enterprise web applications. I build responsive Angular frontends backed by layered ASP.NET Core Web APIs and Microsoft SQL Server databases.</p>
+      <p>Beyond traditional full-stack engineering, I specialize in <strong>ERPNext implementation and consultation</strong>, customizing business workflows and building custom applications using <strong>Python and the Frappe Framework</strong>. I also build practical <strong>AI and business process automation</strong> tools — from browser research pipelines to real-time WebRTC communication — and handle production deployment, VPS administration, and CI/CD maintenance.</p>
+      <div class="about-highlights">
+        <div class="about-pill">$code Full-Stack &amp; Enterprise Software</div>
+        <div class="about-pill">$box ERPNext &amp; Frappe Customization</div>
+        <div class="about-pill">$sparkles AI &amp; Process Automation</div>
+        <div class="about-pill">$server Deployment &amp; Maintenance</div>
+      </div>
+      <div class="about-cta">
+        <a class="btn btn-primary" href="assets/images/Ganesh%20Pawase%20Full-Stack%20Dev%20Resume.pdf" download>$download Download Resume</a>
+        <a class="text-link" href="/projects/">Explore all $project_count projects <span class="arrow">$arrow_right</span></a>
+      </div>
+    </div>
   </div>
-</div></section>
-<section class="shell section" id="blogs"><div class="section-head">
-  <div><p class="eyebrow"><span class="rule"></span>Writing</p><h2>From my blog<span class="accent">.</span></h2></div>
-  <a class="text-link" href="/blogs/">All articles</a></div>$blogs</section>
-<section class="shell section contact" id="contact"><div><p class="eyebrow"><span class="rule"></span>Contact</p><h2>Let's talk<span class="accent">.</span></h2><p>Have a web application or an ERPNext project in mind?</p></div><div class="contact-links"><a class="button primary" href="mailto:itsganeshpawase@gmail.com">$mail Email me</a><a class="button secondary" href="https://www.linkedin.com/in/ganeshpawase/">$linkedin LinkedIn</a></div></section>
+</section>
+
+<section class="section" id="skills">
+  <div class="shell">
+    <div class="section-header" data-reveal>
+      <div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Technology Ecosystem</p>
+        <h2 class="section-title">Tools &amp; <span class="gradient-text">capabilities.</span></h2>
+        <p class="section-subtitle">Official technology stack organized across full-stack engineering, enterprise ERP, AI automation, and production DevOps — no arbitrary percentages, only real capabilities.</p>
+      </div>
+    </div>
+    $marquee
+    <div class="skills-bento" data-reveal-group>$skills</div>
+  </div>
+</section>
+
+<section class="section section-band" id="architecture" data-architecture>
+  <div class="shell">
+    <div data-reveal>
+      <p class="eyebrow"><span class="eyebrow-dot"></span>System Design</p>
+      <h2 class="section-title">Architecture <span class="gradient-text">expertise.</span></h2>
+      <p class="section-subtitle">Clean separation of concerns across enterprise APIs, data access, custom Frappe applications, and automated workflows. Select or hover any node to inspect its role.</p>
+    </div>
+    $architecture
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="shell">
+    <div class="section-header" data-reveal>
+      <div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Selected Work</p>
+        <h2 class="section-title">Featured <span class="gradient-text">projects.</span></h2>
+        <p class="section-subtitle">Real-time communication, applied AI, workflow automation, ERPNext &amp; Frappe solutions, and foundational web applications.</p>
+      </div>
+      <a class="text-link" href="/projects/">View all projects <span class="count-pill">$project_count</span> <span class="arrow">$arrow_right</span></a>
+    </div>
+    $gallery
+  </div>
+</section>
+
+<section class="section section-band" id="experience">
+  <div class="shell">
+    <div class="section-header" data-reveal>
+      <div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Career Journey</p>
+        <h2 class="section-title">Professional <span class="gradient-text">experience.</span></h2>
+      </div>
+      <a class="text-link" href="/experience/">Full timeline <span class="arrow">$arrow_right</span></a>
+    </div>
+    <div class="timeline-wrap">
+      <div class="timeline-track" aria-hidden="true"><div class="timeline-progress"></div></div>
+      $roles
+    </div>
+  </div>
+</section>
+
+<section class="section" id="education">
+  <div class="shell">
+    <div data-reveal>
+      <p class="eyebrow"><span class="eyebrow-dot"></span>Academic Background</p>
+      <h2 class="section-title">Education<span class="accent-dot">.</span></h2>
+    </div>
+    <div class="edu-grid" data-reveal-group>$education</div>
+  </div>
+</section>
+
+<section class="section section-band" id="blogs">
+  <div class="shell">
+    <div class="section-header" data-reveal>
+      <div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Writing &amp; Notes</p>
+        <h2 class="section-title">From my <span class="gradient-text">blog.</span></h2>
+      </div>
+      <a class="text-link" href="/blogs/">All articles <span class="arrow">$arrow_right</span></a>
+    </div>
+    $blogs
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="shell">
+    <div class="glass-card contact-box" data-reveal>
+      <div class="contact-rings" aria-hidden="true"></div>
+      <div style="position:relative;z-index:2;">
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Get In Touch</p>
+        <h2 class="contact-title">Let's Build Something <span class="gradient-text gradient-text-animated">Extraordinary.</span></h2>
+        <p class="contact-desc">Open to full-stack engineering roles, ERPNext &amp; Frappe consulting, AI automation projects, and meaningful software collaborations.</p>
+        <div class="contact-direct">
+          <button class="email-copy-btn" type="button" data-copy-email="itsganeshpawase@gmail.com">
+            $mail <span>itsganeshpawase@gmail.com</span> <small>Copy</small>
+          </button>
+          <div class="hero-actions" style="margin-top:.5rem;">
+            <a class="btn btn-primary" href="mailto:itsganeshpawase@gmail.com">$mail Send Email</a>
+            <a class="btn btn-secondary" href="assets/images/Ganesh%20Pawase%20Full-Stack%20Dev%20Resume.pdf" download>$download Resume</a>
+          </div>
+          <div class="social-row" style="margin-top:.5rem;">
+            <a class="social-btn" href="https://www.linkedin.com/in/ganeshpawase/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">$linkedin</a>
+            <a class="social-btn" href="https://github.com/ganeshpawase95" target="_blank" rel="noopener noreferrer" aria-label="GitHub">$github</a>
+            <a class="social-btn" href="https://dev.to/ganeshpawase95" target="_blank" rel="noopener noreferrer" aria-label="Dev.to">$devto</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" name="contact" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" data-contact-form style="position:relative;z-index:2;">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="sr-only"><label>Don't fill this out if you're human: <input name="bot-field"></label></p>
+        <div class="form-field">
+          <label for="contact-name">Your Name</label>
+          <input id="contact-name" name="name" type="text" required autocomplete="name" placeholder="Jane Doe">
+        </div>
+        <div class="form-field">
+          <label for="contact-email">Email Address</label>
+          <input id="contact-email" name="email" type="email" required autocomplete="email" placeholder="jane@company.com">
+        </div>
+        <div class="form-field">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" required placeholder="Tell me about your project, role, or idea..."></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">$send Send Message</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>

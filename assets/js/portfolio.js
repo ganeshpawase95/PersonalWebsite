@@ -82,6 +82,7 @@
   /* ===== Accessible mobile overlay nav ===== */
   function setMenu(open) {
     if (!menuBtn || !mobileNav) return;
+    if (open) updateActiveNav();
     mobileNav.classList.toggle("is-open", open);
     mobileNav.setAttribute("aria-hidden", String(!open));
     menuBtn.setAttribute("aria-expanded", String(open));
@@ -106,31 +107,36 @@
     if (e.matches) setMenu(false);
   });
 
-  /* ===== Scroll spy for desktop nav ===== */
+  /* ===== Scroll spy for desktop & mobile nav ===== */
   const desktopNav = document.querySelector(".desktop-nav");
+  const mobileNavLinks = document.querySelector(".mobile-nav-links");
   const sections = Array.from(document.querySelectorAll("main section[id]"));
-  if (desktopNav && sections.length) {
+  let updateActiveNav = () => {};
+  if ((desktopNav || mobileNavLinks) && sections.length) {
     let scheduled = false;
-    function updateActiveNav() {
+    updateActiveNav = function () {
       const atBottom = Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight - 4;
       const current = atBottom
         ? sections.at(-1)
         : sections.filter((s) => s.getBoundingClientRect().top <= 160).at(-1) || sections[0];
-      let changed = false;
-      desktopNav.querySelectorAll("a").forEach((a) => {
-        if (!a.hash) return;
-        const isMatch = a.hash === "#" + current.id;
-        if (isMatch && !a.hasAttribute("aria-current")) {
-          a.setAttribute("aria-current", "location");
-          changed = true;
-        } else if (!isMatch && a.hasAttribute("aria-current")) {
-          a.removeAttribute("aria-current");
-          changed = true;
-        }
-      });
-      if (changed) document.dispatchEvent(new CustomEvent("gp:nav-active"));
+      let desktopChanged = false;
+      for (const container of [desktopNav, mobileNavLinks]) {
+        if (!container) continue;
+        container.querySelectorAll("a").forEach((a) => {
+          if (!a.hash) return;
+          const isMatch = a.hash === "#" + current.id;
+          if (isMatch && !a.hasAttribute("aria-current")) {
+            a.setAttribute("aria-current", "location");
+            if (container === desktopNav) desktopChanged = true;
+          } else if (!isMatch && a.hasAttribute("aria-current")) {
+            a.removeAttribute("aria-current");
+            if (container === desktopNav) desktopChanged = true;
+          }
+        });
+      }
+      if (desktopChanged) document.dispatchEvent(new CustomEvent("gp:nav-active"));
       scheduled = false;
-    }
+    };
     window.addEventListener(
       "scroll",
       () => {

@@ -17,7 +17,7 @@ LAYOUT = Template((SOURCE / "layout.html").read_text(encoding="utf-8"))
 SYMBOLS = (ROOT / "assets/images/icons.svg").read_text(encoding="utf-8").replace(
     "<svg ", '<svg width="0" height="0" style="position:absolute" aria-hidden="true" ', 1
 )
-NAV = ["Home", "About", "Skills", "Experience", "Projects", "Blogs", "Contact"]
+NAV = ["Home", "About", "Skills", "Projects", "Experience", "Blogs", "Contact"]
 
 PRELOADER_HTML = """<div class="preloader" aria-hidden="true">
   <div class="preloader-inner">
